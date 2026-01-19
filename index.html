@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday My Forever Friend</title>
+  < meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to bottom, #ffffff, #dff4ff);
+      overflow-x: hidden;
+      color: #034f84;
+      text-align: center;
+    }
+
+    header {
+      padding: 60px 20px;
+      animation: fadeIn 2s ease;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-weight: 400;
+      color: #5faad0;
+    }
+
+    .container {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.8);
+      border-radius: 20px;
+      padding: 30px;
+      margin: 30px 0;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+      animation: slideUp 1.5s ease;
+    }
+
+    .card p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    .btn {
+      margin-top: 25px;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 30px;
+      background: #5faad0;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #034f84;
+      transform: scale(1.05);
+    }
+
+    .hidden-msg {
+      display: none;
+      margin-top: 25px;
+      font-size: 1.2rem;
+      color: #023e8a;
+    }
+
+    footer {
+      padding: 30px;
+      font-size: 0.9rem;
+      color: #5faad0;
+    }
+
+    .bubble {
+      position: fixed;
+      bottom: -100px;
+      background: rgba(173, 216, 230, 0.4);
+      border-radius: 50%;
+      animation: floatUp 10s infinite;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes floatUp {
+      from {
+        transform: translateY(0);
+        opacity: 1;
+      }
+      to {
+        transform: translateY(-120vh);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Floating bubbles -->
+  <script>
+    for (let i = 0; i < 20; i++) {
+      let bubble = document.createElement("div");
+      bubble.className = "bubble";
+      bubble.style.left = Math.random() * 100 + "vw";
+      bubble.style.width = bubble.style.height = Math.random() * 40 + 20 + "px";
+      bubble.style.animationDuration = Math.random() * 5 + 8 + "s";
+      document.body.appendChild(bubble);
+    }
+  </script>
+
+  <header>
+    <h1>🎉 Happy Birthday ✨</h1>
+    <h2>To My Only & Forever Best Friend</h2>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+      <p>
+        Today is not just your birthday,<br>
+        it’s the celebration of a friendship that started in <b>nursery</b>  
+        and is still strong today 💙
+      </p>
+    </div>
+
+    <div class="card">
+      <p>
+        From school benches to life lessons,<br>
+        from silly laughs to serious talks,<br>
+        you have been my <b>only friend</b>, my constant, my safe place.
+      </p>
+    </div>
+
+    <div class="card">
+      <p>
+        No matter where life takes us,<br>
+        this bond will always stay the same —  
+        simple, pure and unbreakable 🤍
+      </p>
+
+      <button class="btn" onclick="showMessage()">Click for a Surprise 🎁</button>
+
+      <div class="hidden-msg" id="msg">
+        You are not just my friend,<br>
+        you are my family by choice.<br>
+        Thank you for growing up with me 💫
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    Made with 🤍 & Sky Blue memories | Friends since Nursery
+  </footer>
+
+  <script>
+    function showMessage() {
+      document.getElementById("msg").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
